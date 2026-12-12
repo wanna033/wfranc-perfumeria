@@ -12,3 +12,5 @@ Sitio estático para explorar el catálogo local de fragancias. Abre `index.html
 El PDF original permanece intacto y se excluye del repositorio público. Algunas páginas imprimen un precio anterior de $250.000 encima del precio vigente; el archivo generado toma el precio vigente visible. El catálogo indica que son réplicas 1.1 y que las imágenes son de referencia. La disponibilidad se confirma por WhatsApp al **310 203 5327**.
 
 El catálogo aporta tamaño en ml para 23 referencias y tipo de fragancia para 462. No incluye notas aromáticas. La ficha muestra "No indicado en el catálogo" en los campos sin dato y permite consultar esa referencia directamente por WhatsApp.
+
+Contacto público: WhatsApp **310 203 5327** y TikTok [@wfraganc](https://www.tiktok.com/@wfraganc).

@@ -15,6 +15,11 @@
 .catalog-section .section-heading h2{font-size:clamp(36px,3.4vw,50px)}
 .toolbar{padding:11px 0}
 .results-line{margin:14px 0}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tiktok-link{border:1px solid #c8bca9;color:#fff;background:transparent}
+.tiktok-link:hover{background:#322d25}
+.footer-bottom{gap:18px}
+.footer-bottom a:hover{color:#fff}
 .card-image{position:relative;display:block;aspect-ratio:1.12/1}
 .card-image img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:contain;min-height:0}
 .card{animation:fadeUp .38s ease both;transition:transform .25s ease,box-shadow .25s ease}
@@ -59,6 +64,9 @@
   .card-price{font-size:14px}
   .add-button{width:29px;height:29px}
   .card:active{transform:scale(.99)}
+  .contact-actions{align-items:stretch;flex-direction:column;max-width:340px}
+  .contact-actions .button{width:100%}
+  .footer-bottom{flex-wrap:wrap;row-gap:14px}
   .product-dialog{animation:sheetIn .26s ease both}
   @keyframes sheetIn{from{opacity:.8;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 }
