@@ -4,7 +4,7 @@ Sitio estático para explorar el catálogo local de fragancias. Abre `index.html
 
 ## Contenido
 
-- `index.html`, `styles.css`, `enhancements.css`, `script.js`: página, navegación visual por marca, ficha emergente de cada loción, búsqueda, filtros, orden, selección y enlace de pedido por WhatsApp.
+- `index.html`, `styles.css`, `enhancements.css`, `mobile-polish.css`, `script.js`: catálogo de productos y precios al inicio, navegación visual por marca más abajo, fichas de lociones, búsqueda, filtros, orden, selección y pedido por WhatsApp. La vista móvil y las animaciones respetan la preferencia de movimiento reducido.
 - `products.js` y `products.json`: 546 referencias extraídas del PDF. Cada `price` es el `basePrice` individual del catálogo más **25.000 COP**.
 - `assets/products/`: imágenes de las referencias. Las variantes de tapa comparten la foto de su fragancia.
 - `build_catalog.py`: permite regenerar los datos y las imágenes desde `1.1 PERFUMERÍA_.pdf` con Python, PyMuPDF y Pillow.

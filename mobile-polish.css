@@ -1,0 +1,75 @@
+/* The catalog is the first destination; the brand directory follows it. */
+.hero{
+  height:135px;
+  min-height:0;
+  max-height:none;
+  background-position:center 61%;
+}
+.hero-content{padding:0;margin-left:clamp(20px,5vw,86px);animation:fadeUp .55s ease both}
+.hero .eyebrow{font-size:9px;margin-bottom:8px}
+.hero h1{font-size:clamp(28px,3vw,42px);line-height:1.1}
+.hero-content>p:not(.eyebrow),.hero .button,.hero-caption{display:none}
+.catalog-section{padding-top:26px}
+.catalog-section .section-heading{margin-bottom:20px}
+.catalog-section .section-heading .eyebrow{margin-bottom:8px}
+.catalog-section .section-heading h2{font-size:clamp(36px,3.4vw,50px)}
+.toolbar{padding:11px 0}
+.results-line{margin:14px 0}
+.card-image{position:relative;display:block;aspect-ratio:1.12/1}
+.card-image img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:contain;min-height:0}
+.card{animation:fadeUp .38s ease both;transition:transform .25s ease,box-shadow .25s ease}
+.card:nth-child(4n + 2){animation-delay:.04s}
+.card:nth-child(4n + 3){animation-delay:.08s}
+.card:nth-child(4n + 4){animation-delay:.12s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(38,29,18,.10)}
+.filter,.add-button,.button,.show-more{transition:background-color .2s ease,color .2s ease,transform .2s ease,border-color .2s ease}
+.filter:active,.add-button:active,.button:active,.show-more:active{transform:scale(.96)}
+.product-dialog{animation:modalIn .28s cubic-bezier(.2,.8,.2,1) both}
+.product-backdrop{animation:fadeIn .25s ease both}
+.bag-drawer{animation:drawerIn .28s ease both}
+.brand-selection{animation:fadeUp .25s ease both}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes modalIn{from{opacity:0;transform:translate(-50%,-48%) scale(.98)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes drawerIn{from{transform:translateX(24px);opacity:.6}to{transform:translateX(0);opacity:1}}
+
+@media(max-width:690px){
+  .hero{height:116px;background-position:center 60%}
+  .hero-content{margin-left:16px;max-width:300px}
+  .hero .eyebrow{font-size:8px;margin-bottom:6px}
+  .hero h1{font-size:26px;line-height:1.05}
+  .catalog-section{padding:18px 10px 62px}
+  .catalog-section .section-heading{margin-bottom:13px}
+  .catalog-section .section-heading h2{font-size:31px}
+  .catalog-section .section-heading>p{display:none}
+  .catalog-section .section-heading .eyebrow{font-size:9px;margin-bottom:5px}
+  .toolbar{gap:7px;padding:8px 0}
+  .toolbar .search{height:42px;flex-basis:100%}
+  .filters{order:0;flex:1;width:auto;gap:2px}
+  .filter{font-size:10px;padding:9px 8px}
+  .sort-label{order:1;margin-left:auto;font-size:0;gap:0}
+  .sort-label select{height:38px;min-width:105px;padding:7px;font-size:11px}
+  .results-line{margin:10px 0;font-size:10px}
+  .product-grid{gap:8px}
+  .card-image{aspect-ratio:1/1;padding:7px}
+  .card-image img{inset:7px;width:calc(100% - 14px);height:calc(100% - 14px)}
+  .card-body{padding:10px 9px 11px}
+  .card-kicker{font-size:8px;margin-bottom:5px}
+  .card h3{font-size:11px;line-height:1.3;min-height:43px;margin-bottom:8px}
+  .card-price{font-size:14px}
+  .add-button{width:29px;height:29px}
+  .card:active{transform:scale(.99)}
+  .product-dialog{animation:sheetIn .26s ease both}
+  @keyframes sheetIn{from{opacity:.8;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:360px){
+  .catalog-section{padding-inline:8px}
+  .hero h1{font-size:24px}
+  .filter{padding:8px 6px}
+  .sort-label select{min-width:93px}
+  .card-price{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-content,.card,.product-dialog,.product-backdrop,.bag-drawer,.brand-selection{animation:none}
+  .card,.filter,.add-button,.button,.show-more{transition:none}
+}
