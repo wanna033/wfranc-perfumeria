@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#161411">
+  <meta name="description" content="Explora el catálogo de perfumería W’FRANC. Encuentra tu próxima fragancia y pide por WhatsApp.">
+  <title>W’FRANC · Perfumería</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="enhancements.css">
+  <script src="products.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline">PERFUMERÍA W’FRANC <span>·</span> TU FRAGANCIA, TU FIRMA</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="W’FRANC, ir al inicio"><img src="assets/logo.png" alt="W’FRANC"></a>
+    <nav aria-label="Navegación principal"><a href="#marcas">Marcas</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+    <button id="bagButton" class="bag-button" type="button" aria-label="Abrir selección">Mi selección <span id="bagCount">0</span></button>
+  </header>
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">UN UNIVERSO DE FRAGANCIAS</p>
+        <h1>Encuentra el aroma<br><em>que habla de ti.</em></h1>
+        <p>Explora nuestra colección y elige la fragancia que quieres llevar contigo.</p>
+        <a class="button button-light" href="#catalogo">Explorar catálogo <span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="hero-caption">W’FRANC · PERFUMERÍA</span>
+    </section>
+
+    <section class="intro" id="nosotros">
+      <p class="eyebrow">BIENVENIDO A W’FRANC</p>
+      <h2>El lujo está en elegir<br><em>tu esencia.</em></h2>
+      <p>Una selección amplia para descubrir, comparar y encontrar tu favorita. Recorre cada referencia con calma; cuando estés listo, arma tu selección y escríbenos por WhatsApp.</p>
+      <div class="intro-line"><span>CLÁSICAS</span><span>ÁRABES</span><span>PARA CADA ESTILO</span></div>
+    </section>
+
+    <section id="marcas" class="brands-section">
+      <div class="section-heading"><div><p class="eyebrow">ENCUENTRA TU FIRMA</p><h2>Explora por <em>marca</em></h2></div><p>Descubre cada casa de fragancias a través de sus referencias.</p></div>
+      <div class="brand-tools"><label class="search"><span aria-hidden="true">⌕</span><input id="brandSearch" type="search" placeholder="Buscar una marca..." aria-label="Buscar marcas"></label><span id="brandCount"></span></div>
+      <div id="brandGrid" class="brand-grid"></div>
+      <button id="showBrands" class="show-more" type="button">Ver todas las marcas <span aria-hidden="true">↓</span></button>
+    </section>
+
+    <section id="catalogo" class="catalog-section">
+      <div class="section-heading"><div><p class="eyebrow">DESCUBRE LA COLECCIÓN</p><h2>Nuestras <em>fragancias</em></h2></div><p>Busca por nombre y encuentra la loción perfecta para ti.</p></div>
+      <div class="toolbar">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Buscar una fragancia..." aria-label="Buscar fragancias"></label>
+        <div class="filters" role="group" aria-label="Tipo de fragancia"><button class="filter active" data-section="Todas" type="button">Todas</button><button class="filter" data-section="Clásica" type="button">Clásicas</button><button class="filter" data-section="Árabe" type="button">Árabes</button></div>
+        <label class="sort-label">Ordenar <select id="sortSelect" aria-label="Ordenar productos"><option value="catalog">Catálogo</option><option value="low">Menor precio</option><option value="high">Mayor precio</option><option value="az">A–Z</option></select></label>
+      </div>
+      <div class="results-line"><span id="resultCount"></span><span>Precios en COP</span></div>
+      <div id="brandSelection" class="brand-selection" hidden><span id="selectedBrand"></span><button id="clearBrand" type="button">Ver todas las marcas ×</button></div>
+      <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state" hidden><h3>No encontramos esa fragancia</h3><p>Prueba con otro nombre o explora todas las referencias.</p><button id="resetButton" class="button button-dark" type="button">Ver todas</button></div>
+      <button id="showMore" class="show-more" type="button" hidden>Ver más fragancias <span aria-hidden="true">↓</span></button>
+      <p class="catalog-note">Productos réplica 1.1. Las fotografías son imágenes de referencia. Consulta disponibilidad antes de confirmar tu pedido.</p>
+    </section>
+
+    <section id="contacto" class="contact-section"><div><p class="eyebrow">ESTAMOS PARA AYUDARTE</p><h2>¿Ya encontraste<br><em>tu fragancia?</em></h2><p>Escríbenos y te ayudamos con tu pedido, disponibilidad y cualquier duda.</p><a class="button button-light" href="https://wa.me/573102035327?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20fragancias%20de%20W%E2%80%99FRANC" target="_blank" rel="noopener">Hablar por WhatsApp <span aria-hidden="true">↗</span></a><a class="phone" href="tel:+573102035327">310 203 5327</a></div><img src="Monograma W’FRANC con detalle marfil.png" alt="Monograma W’FRANC"></section>
+  </main>
+  <footer><div class="footer-brand">W’FRANC</div><p>Perfumería para expresar quién eres.</p><div class="footer-bottom"><span>© <span id="year"></span> W’FRANC</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="bagDrawer" class="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden><div class="drawer-top"><div><p class="eyebrow">TU SELECCIÓN</p><h2 id="bagTitle">Mis fragancias</h2></div><button id="closeBag" class="close-bag" type="button" aria-label="Cerrar selección">×</button></div><div id="bagItems" class="bag-items"></div><div class="drawer-bottom"><div class="total"><span>Total estimado</span><strong id="bagTotal">$0</strong></div><p>Confirma disponibilidad y valor final por WhatsApp.</p><button id="sendBag" class="button button-dark" type="button">Consultar por WhatsApp ↗</button></div></aside>
+  <div id="productBackdrop" class="product-backdrop" hidden></div>
+  <section id="productDialog" class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="detailName" hidden>
+    <button id="closeProduct" class="product-close" type="button" aria-label="Cerrar ficha">×</button>
+    <div class="product-detail-image"><img id="detailImage" alt=""></div>
+    <div class="product-detail-content"><p class="eyebrow" id="detailCategory"></p><p class="detail-brand" id="detailBrand"></p><h2 id="detailName"></h2><strong id="detailPrice" class="detail-price"></strong><p class="detail-description">Explora los datos disponibles de esta referencia. Si deseas conocer su aroma o confirmar la presentación, escríbenos y te asesoramos.</p><dl class="detail-specs"><div><dt>Presentación</dt><dd id="detailVolume"></dd></div><div><dt>Tipo</dt><dd id="detailConcentration"></dd></div><div><dt>Perfil aromático</dt><dd>No indicado en el catálogo</dd></div><div><dt>Disponibilidad</dt><dd>Consultar por WhatsApp</dd></div></dl><p class="detail-note" id="detailSource"></p><div class="detail-actions"><button id="detailAdd" class="button button-dark" type="button">Agregar a mi selección +</button><a id="detailWhatsapp" class="button button-outline" target="_blank" rel="noopener">Preguntar por esta fragancia ↗</a></div><button id="detailShare" class="share-button" type="button">Copiar enlace de esta fragancia</button></div>
+  </section>
+</body>
+</html>
